@@ -9,11 +9,11 @@ const socket = io.connect("http://localhost:3001");
 const ChatRoom = ({ username, room }) => {
   const [messages, setMessages] = useState([]);
   const [newMessage, setNewMessage] = useState("");
-  const [typingUsers, setTypingUsers] = useState([]); // multiple users typing
+  const [typingUsers, setTypingUsers] = useState([]); 
   const messagesEndRef = useRef(null);
 
   useEffect(() => {
-    // Join room
+    
     socket.emit("join_room", room);
 
     // Receive messages
